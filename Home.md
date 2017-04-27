@@ -1,6 +1,3 @@
-Welcome to the OSD1 wiki!
-
-
 About reference, function and License
 ===========================
 This project is maden to practice OSS and programing.
@@ -13,18 +10,21 @@ Documents
 > <img src="http://i64.tinypic.com/14j6ooi.png" height = "400" width = "800">
 >
 > - Make a Notepad homepage
+> - Main screenshot
 >
 >
 > **Function**
-> - Tap menu design
-> - Animated tap menu
-> - Clock that constructed letter
-> - Weather notification - depends on location
-> - Calendar
-> - Note input function
-> - Note save, Inquiry, delete, search
-> - Background image
-> - Change the font : NanumGothicWeb
+> - Tap menu design : For design.
+> - Animated tap menu : If menu bar is clicked, appear the image including motion.
+> - Clock that constructed letter : It depends on local time, is constructed by letter, and character corresponds local time that changed white letter. So, Use black background and black character color. Source is written under the 'Function'. 
+> - Weather notification - depends on location : Weather is very important. Source is written under the 'Function'.
+> - Calendar : We need to know what is date today and what events is in this month. Calendar by Google.
+> - Note input function : Like a putting image, changing a fonts, size, format, align, link, and color ect for eaze. So, use Nick Editor (Open Source Text Editor) Source is written under the 'Function'. 
+> - Note save, Inquiry, delete, search : For supervising the notes.
+> - Background image : Just white image is not good.
+> - Change the font : NanumGothicWeb : Basic font is bored.
+> - Span main title : For design.
+> - Title shade : For design. 
 >
 >
 >
