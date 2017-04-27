@@ -24,6 +24,9 @@ Documents
 > - <img src="http://i63.tinypic.com/ve4zeu.png" height = "400" width = "400">
 > 
 > - Weather notification - depends on location : Weather is very important. It changes C -> F, F <- C and notify weather with cute image. Source is written under the 'Function'.
+>
+> - <img src="http://i66.tinypic.com/148j15h.png" height = "400" width = "400">
+> 
 > - Calendar : We need to know what is date today and what events is in this month. Calendar by Google.
 > - Note input function : Like a putting image, changing a fonts, size, format, align, link, and color ect for eaze. So, use Nick Editor (Open Source Text Editor) Source is written under the 'Function'. 
 > - Note save, Inquiry, delete, search : For supervising the notes.
