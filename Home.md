@@ -32,7 +32,10 @@ Documents
 > - <img src="http://i67.tinypic.com/11add6o.png" height = "100" width = "400">
 > 
 > - Note input function : Like a putting image, changing a fonts, size, format, align, link, and color ect for eaze. So, use Nick Editor (Open Source Text Editor) Source is written under the 'Function'. 
-> - Note save, Inquiry, delete, search : For supervising the notes.
+>
+> - <img src="http://i67.tinypic.com/2zhik4i.png" height = "100" width = "400">
+>
+> - Note save, Inquiry, delete, search : For supervising the notes. Using Web SQL Database. So, IE is difficult.
 > - Background image : Just white image is not good.
 > - Change the font : NanumGothicWeb : Basic font is bored.
 > - Span main title : For design.
