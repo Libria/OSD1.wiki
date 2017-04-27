@@ -31,7 +31,7 @@ Documents
 > 
 > - <img src="http://i67.tinypic.com/11add6o.png" height = "100" width = "400">
 > 
-> - Note input function : Like a putting image, changing a fonts, size, format, align, link, and color ect for eaze. So, use Nick Editor (Open Source Text Editor) Source is written under the 'Function'. 
+> - Note input function : Like a putting image, changing a fonts, size, format, align, link, and color ... ect for eaze. So, use Nick Editor (Open Source Text Editor) Source is written under the 'Function'. 
 >
 > - <img src="http://i67.tinypic.com/2zhik4i.png" height = "100" width = "400">
 >
