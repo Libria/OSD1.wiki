@@ -16,7 +16,9 @@ Documents
 > **Function**
 > - Tap menu design : For design.
 > - Animated tap menu : If menu bar is clicked, appear the image including motion.
-> <img src="http://i64.tinypic.com/fvjk8j.png" height = "400" width = "400">
+> - 
+> - <img src="http://i64.tinypic.com/fvjk8j.png" height = "400" width = "400">
+> - 
 > - Clock that constructed letter : It depends on local time, is constructed by letter, and character corresponds local time that changed white letter. So, Use black background and black character color. Source is written under the 'Function'. Sometimes, it doesn't work without refresh. 
 > - Weather notification - depends on location : Weather is very important. Source is written under the 'Function'.
 > - Calendar : We need to know what is date today and what events is in this month. Calendar by Google.
