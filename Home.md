@@ -41,6 +41,8 @@ Documents
 > - Span main title : For design.
 > - Title shade : For design. 
 > - blind class github link
+> 
+> - packaging file : Using electron. it needs npm start;
 >
 >
 >
