@@ -40,7 +40,7 @@ Documents
 > - Change the font : NanumGothicWeb : Basic font is bored.
 > - Span main title : For design.
 > - Title shade : For design. 
->
+> - blind class github link
 >
 >
 >
